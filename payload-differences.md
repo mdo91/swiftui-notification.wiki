@@ -1,3 +1,5 @@
+Definition: is a JSON that should be sent by the backend to notify users:
+
 default payload:
 ```json
 {
@@ -11,7 +13,7 @@ default payload:
 ```
 
 for localised push notification:
-
+```json
 {
   "aps": {
     "alert": {
@@ -21,10 +23,10 @@ for localised push notification:
     }
   }
 }
-
+```
 
 for grouping notifications thread-id parameter can be included in the payload:
-
+```json
 {
   "aps": {
     "alert": {
@@ -34,9 +36,9 @@ for grouping notifications thread-id parameter can be included in the payload:
     "thread-id": "casserole-12345"
   }
 }
-
+```
 adding a badge:
-
+```json
 {
   "aps": {
     "alert": {
@@ -46,11 +48,11 @@ adding a badge:
     "badge": 12
   }
 }
-
+```
 for adding a specific sound:
 
 firstly the name of the sound file to be added filename.caf to your Xcode project and include its name in your payload:
-
+```json
 {
   "aps": {
     "alert": {
@@ -60,10 +62,10 @@ firstly the name of the sound file to be added filename.caf to your Xcode projec
     "sound": "filename.caf"
   }
 }
-
+```
 
 Critical Alert Sounds
-
+```json
 {
   "aps": {
     "alert": {
@@ -78,9 +80,9 @@ Critical Alert Sounds
     }
   }
 }
-
+```
 Everything outside of the aps key is for your personal use:
-
+```json
 {
   "aps": {
     "alert": {
@@ -92,7 +94,7 @@ Everything outside of the aps key is for your personal use:
     "longitude": -122.03118
   }
 }
-
+```
 As of iOS 13 you are required to specify, in the headers, what type of push notification is being sent. You should specify a value of alert when the delivery of your notification displays an alert, plays a sound or updates the badge. For silent notifications that do not interact with the user you instead specify the value of background.
 
 
