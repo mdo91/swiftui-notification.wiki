@@ -1,5 +1,5 @@
 default payload:
-
+```json
 {
   "aps": {
     "alert": {
@@ -8,6 +8,7 @@ default payload:
     }
   }
 }
+```
 
 for localised push notification:
 
