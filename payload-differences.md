@@ -1,4 +1,4 @@
-Definition: is a JSON that should be sent by the backend to notify users:
+Definition: payload is JSON data that should be sent by the backend to notify users via APNs:
 
 default payload:
 ```json
